@@ -552,6 +552,17 @@
       "photos": []
     },
     {
+      "id": "bc39e27f-9f11-4421-bd36-d42aa2783158",
+      "vehicleId": "juke",
+      "date": "2026-12-11",
+      "mileage": 180541,
+      "title": "snow tires installed",
+      "description": "",
+      "cost": 0,
+      "notes": "All eight tires show 80% life remaining.",
+      "photos": []
+    },
+    {
       "id": "bd1f39bf-7b38-4a34-8191-e91196472edf",
       "vehicleId": "phoenix",
       "date": "2026-08-16",
@@ -808,11 +819,11 @@
   "metadata": [
     {
       "key": "lastModified",
-      "value": "2026-10-17T16:12:58.223Z"
+      "value": "2026-12-11T21:53:44.303Z"
     },
     {
       "key": "lastPushedTimestamp",
-      "value": "2026-09-28T13:47:17.378Z"
+      "value": "2026-10-17T16:12:58.223Z"
     },
     {
       "key": "schemaVersion",
@@ -833,14 +844,6 @@
       "id": "0f66c5be-4f03-4506-a380-6899eef3c622",
       "vehicleId": "acc0bd10-ffca-43d5-bf7b-0bf0b1e8442c",
       "title": "Basement wall - water repair",
-      "date": "",
-      "mileage": null,
-      "description": ""
-    },
-    {
-      "id": "1c02a958-39b6-4247-b3df-cce66d8fa79a",
-      "vehicleId": "juke",
-      "title": "snow tires installed",
       "date": "",
       "mileage": null,
       "description": ""
@@ -1107,7 +1110,7 @@
       "make": "Nissan",
       "model": "Juke SV",
       "purchaseDate": "",
-      "currentMileage": 178857,
+      "currentMileage": 180541,
       "notes": "Lug torque: 83lb-ft\nOil: NAPA 1358, 4.5 qts 0w20\nAir: 6044\nSpark plugs: NGK 95003\nWipers: 24\"/14\"/12\"\nTires: 215/55-17\nRear tires straight to the front, front tires cross to the rear",
       "active": true
     },
@@ -1203,5 +1206,5 @@
       "active": true
     }
   ],
-  "lastModified": "2026-10-17T16:12:58.223Z"
+  "lastModified": "2026-12-11T21:53:44.303Z"
 }
