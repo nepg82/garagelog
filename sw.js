@@ -1,4 +1,4 @@
-const CACHE_NAME = "garage-log-v1.2.0";
+const CACHE_NAME = "garage-log-v1.2.1";
 
 const FILES_TO_CACHE = [
     "./",
@@ -27,7 +27,7 @@ self.addEventListener("activate", event => {
         caches.keys().then(keys =>
             Promise.all(
                 keys
-                    .filter(key => key !== CACHE_NAME)
+                    .filter(key => key.startsWith('garage-log-') && key !== CACHE_NAME)
                     .map(key => caches.delete(key))
             )
         )
